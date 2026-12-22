@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T19:00:16.904Z",
-  "area_count": 14,
+  "generated_at": "2026-12-22T19:00:17.263Z",
+  "area_count": 15,
   "location_count": 60,
   "areas": [
     {
@@ -12,6 +12,11 @@
       "area_id": "f46ff483-8f76-4039-8cc7-c52f52ae95a3",
       "area_name": "池田町",
       "filename": "2026/area_池田町_f46ff483-8f76-4039-8cc7-c52f52ae95a3_daily_metrics.csv"
+    },
+    {
+      "area_id": "15083d4f-97c3-453e-9f46-4b091614197a",
+      "area_name": "越前町",
+      "filename": "2026/area_越前町_15083d4f-97c3-453e-9f46-4b091614197a_daily_metrics.csv"
     },
     {
       "area_id": "03fca8ec-a9a9-4fa3-be9d-5edadab1b4ae",
